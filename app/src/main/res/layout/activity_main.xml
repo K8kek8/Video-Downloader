@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fitsSystemWindows="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Video Downloader" android:textSize="24sp" android:textStyle="bold" />
+        <EditText android:id="@+id/url" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="Pega el enlace" android:importantForAutofill="no" android:inputType="textUri" />
+        <Button android:id="@+id/paste" style="@style/Widget.Material3.Button.OutlinedButton.Icon" android:layout_width="match_parent" android:layout_height="wrap_content" android:drawableStart="@drawable/ic_paste" android:text="Pegar" />
+        <Button android:id="@+id/search" android:layout_width="match_parent" android:layout_height="wrap_content" android:drawableStart="@drawable/ic_search" android:text="Buscar formatos" />
+        <RadioGroup android:id="@+id/mode" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+            <RadioButton android:id="@+id/video" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:checked="true" android:drawableEnd="@drawable/ic_video" android:text="Video" />
+            <RadioButton android:id="@+id/audio" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:drawableEnd="@drawable/ic_audio" android:text="Solo audio" />
+        </RadioGroup>
+        <Spinner android:id="@+id/formats" android:layout_width="match_parent" android:layout_height="48dp" />
+        <Button android:id="@+id/download" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:drawableStart="@drawable/ic_download" android:text="Descargar" />
+        <ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" />
+        <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="8dp" android:textIsSelectable="true" />
+        <Button android:id="@+id/cancel" style="@style/Widget.Material3.Button.OutlinedButton.Icon" android:layout_width="match_parent" android:layout_height="wrap_content" android:drawableStart="@drawable/ic_cancel" android:text="Cancelar" />
+        <Button android:id="@+id/update" style="@style/Widget.Material3.Button.TextButton.Icon" android:layout_width="match_parent" android:layout_height="wrap_content" android:drawableStart="@drawable/ic_update" android:text="Actualizar yt-dlp" />
+    </LinearLayout>
+</ScrollView>
